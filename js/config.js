@@ -1,0 +1,1 @@
+export const CONFIG={width:900,height:560,playerSpeed:3.2,dashSpeed:7.5,dashCost:24,recharge:9,batteryMax:100,playerRadius:13};
