@@ -1,0 +1,1 @@
+import {distance} from "./geometry.js";export function hitHazard(player,level){return level.hazards.some(([x,y,r])=>distance(player,{x,y})<r+12);}
