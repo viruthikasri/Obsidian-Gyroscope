@@ -1,0 +1,1 @@
+export function createState(){return{level:0,player:{x:90,y:280},batteryA:100,batteryB:100,keys:{},running:false,won:false,ratioSolved:false,checkpoint:{x:90,y:280},lastTime:0};}
