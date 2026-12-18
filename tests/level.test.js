@@ -1,0 +1,1 @@
+import{strict as assert}from"node:assert";import{LEVELS}from"../js/levels.js";assert.equal(LEVELS.length,2);assert.deepEqual(LEVELS[0].ratios,[[1,2]]);assert.deepEqual(LEVELS[1].ratios,[[2,3],[3,4]]);console.log("level tests passed")
