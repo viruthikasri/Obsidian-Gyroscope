@@ -1,0 +1,1 @@
+import{strict as assert}from"node:assert";import{normalizeRatio,ratioMatches}from"../js/ratio.js";assert.deepEqual(normalizeRatio(2,4),[1,2]);assert.equal(ratioMatches([2,4],[1,2]),true);assert.equal(ratioMatches([2,3],[1,2]),false);console.log("ratio tests passed")
