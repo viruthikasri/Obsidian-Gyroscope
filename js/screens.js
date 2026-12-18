@@ -1,0 +1,1 @@
+export function showScreen(title,message,button="Continue"){const o=document.querySelector("#overlay");o.classList.remove("hidden");o.querySelector("h2").textContent=title;o.querySelector("p:not(.eyebrow)").textContent=message;o.querySelector("button").textContent=button;}export function hideScreen(){document.querySelector("#overlay").classList.add("hidden");}
