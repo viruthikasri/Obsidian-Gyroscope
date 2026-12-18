@@ -1,0 +1,1 @@
+export function updateHud(s,level){document.querySelector("#levelName").textContent=level.name;document.querySelector("#objective").textContent=level.hint;document.querySelector("#batteryA").style.width=s.batteryA+"%";document.querySelector("#batteryB").style.width=s.batteryB+"%";}
