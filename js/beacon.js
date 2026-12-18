@@ -1,0 +1,1 @@
+import {distance} from "./geometry.js";export function reachedBeacon(player,level){return distance(player,level.beacon)<30;}
