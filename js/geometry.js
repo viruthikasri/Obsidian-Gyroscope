@@ -1,0 +1,1 @@
+export const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));export function circleRect(x,y,r,[rx,ry,rw,rh]){const cx=clamp(x,rx,rx+rw),cy=clamp(y,ry,ry+rh);return (x-cx)**2+(y-cy)**2<r*r;}export const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
