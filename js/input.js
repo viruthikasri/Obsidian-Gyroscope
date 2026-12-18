@@ -1,0 +1,1 @@
+export function attachInput(state,onRestart){window.addEventListener("keydown",e=>{const k=e.key.toLowerCase();if([" ","arrowup","arrowdown","arrowleft","arrowright"].includes(k))e.preventDefault();state.keys[k]=true;if(k==="r")onRestart();});window.addEventListener("keyup",e=>state.keys[e.key.toLowerCase()]=false);}
